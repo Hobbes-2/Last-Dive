@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://t46utgg5tsa6"]
+
+[ext_resource type="Script" uid="uid://bxos480unydjy" path="res://Scripts/player.gd" id="1_v0iea"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f60y1"]
+
+[node name="Player" type="CharacterBody2D" unique_id=1108353526]
+script = ExtResource("1_v0iea")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=644794898]
+shape = SubResource("RectangleShape2D_f60y1")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=637315]
+
+[node name="Parts" type="Node" parent="." unique_id=1909653142]
+
+[node name="ArmR" type="Sprite2D" parent="Parts" unique_id=1248250193]
+
+[node name="RigidBody2D" type="RigidBody2D" parent="Parts/ArmR" unique_id=557938914]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Parts/ArmR/RigidBody2D" unique_id=36336359]
+
+[node name="Body" type="Sprite2D" parent="Parts" unique_id=38952348]
+
+[node name="RigidBody2D" type="RigidBody2D" parent="Parts/Body" unique_id=1103394719]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Parts/Body/RigidBody2D" unique_id=96061088]
+
+[node name="Head" type="Sprite2D" parent="Parts" unique_id=1143208885]
+
+[node name="RigidBody2D" type="RigidBody2D" parent="Parts/Head" unique_id=54497772]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Parts/Head/RigidBody2D" unique_id=689275484]
+
+[node name="LegL" type="Sprite2D" parent="Parts" unique_id=228086585]
+
+[node name="RigidBody2D" type="RigidBody2D" parent="Parts/LegL" unique_id=30884155]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Parts/LegL/RigidBody2D" unique_id=1294220341]
+
+[node name="LegR" type="Sprite2D" parent="Parts" unique_id=298474205]
+
+[node name="RigidBody2D" type="RigidBody2D" parent="Parts/LegR" unique_id=663944509]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Parts/LegR/RigidBody2D" unique_id=448124263]
+
+[node name="Torso" type="Sprite2D" parent="Parts" unique_id=355161131]
+
+[node name="RigidBody2D" type="RigidBody2D" parent="Parts/Torso" unique_id=1562114927]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Parts/Torso/RigidBody2D" unique_id=579777570]
+
+[node name="ArmL" type="Sprite2D" parent="Parts" unique_id=1219942514]
+
+[node name="RigidBody2D" type="RigidBody2D" parent="Parts/ArmL" unique_id=698098642]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Parts/ArmL/RigidBody2D" unique_id=644136387]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=917252376]
+offset_left = -24.0
+offset_top = -24.0
+offset_right = 24.0
+offset_bottom = 24.0
