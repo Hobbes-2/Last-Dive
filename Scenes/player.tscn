@@ -3,61 +3,225 @@
 [ext_resource type="Script" uid="uid://bxos480unydjy" path="res://Scripts/player.gd" id="1_v0iea"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_f60y1"]
+size = Vector2(20, 160)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_v0iea"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v0iea"]
+size = Vector2(24, 72)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_cvnsp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cvnsp"]
+size = Vector2(32, 48)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_6t5aa"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6t5aa"]
+size = Vector2(32, 32)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_vgqql"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vgqql"]
+size = Vector2(16, 64)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_x3wgy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x3wgy"]
+size = Vector2(16, 64)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_fkybt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fkybt"]
+size = Vector2(32, 16)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_3smsa"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3smsa"]
+size = Vector2(16, 72)
 
 [node name="Player" type="CharacterBody2D" unique_id=1108353526]
 script = ExtResource("1_v0iea")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=644794898]
+position = Vector2(63, 24)
 shape = SubResource("RectangleShape2D_f60y1")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=637315]
 
 [node name="Parts" type="Node" parent="." unique_id=1909653142]
 
-[node name="ArmR" type="Sprite2D" parent="Parts" unique_id=1248250193]
+[node name="Node" type="Node" parent="." unique_id=304172419]
 
-[node name="RigidBody2D" type="RigidBody2D" parent="Parts/ArmR" unique_id=557938914]
+[node name="ArmR" type="Node2D" parent="Node" unique_id=495229055]
+position = Vector2(8, -16)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Parts/ArmR/RigidBody2D" unique_id=36336359]
+[node name="Head" type="Node2D" parent="Node" unique_id=1866579209]
+position = Vector2(0, -24)
 
-[node name="Body" type="Sprite2D" parent="Parts" unique_id=38952348]
+[node name="Torso" type="Node2D" parent="Node" unique_id=236358205]
+position = Vector2(0, 24)
 
-[node name="RigidBody2D" type="RigidBody2D" parent="Parts/Body" unique_id=1103394719]
+[node name="LegL" type="Node2D" parent="Node" unique_id=571647174]
+position = Vector2(-8, 40)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Parts/Body/RigidBody2D" unique_id=96061088]
+[node name="LegR" type="Node2D" parent="Node" unique_id=482602219]
+position = Vector2(8, 40)
 
-[node name="Head" type="Sprite2D" parent="Parts" unique_id=1143208885]
+[node name="Center" type="Node2D" parent="Node" unique_id=743998277]
 
-[node name="RigidBody2D" type="RigidBody2D" parent="Parts/Head" unique_id=54497772]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=198956924]
+visible = false
+offset_left = -32.0
+offset_top = -16.0
+offset_right = -8.0
+offset_bottom = 56.0
+color = Color(1, 1, 0, 1)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Parts/Head/RigidBody2D" unique_id=689275484]
-
-[node name="LegL" type="Sprite2D" parent="Parts" unique_id=228086585]
-
-[node name="RigidBody2D" type="RigidBody2D" parent="Parts/LegL" unique_id=30884155]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Parts/LegL/RigidBody2D" unique_id=1294220341]
-
-[node name="LegR" type="Sprite2D" parent="Parts" unique_id=298474205]
-
-[node name="RigidBody2D" type="RigidBody2D" parent="Parts/LegR" unique_id=663944509]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Parts/LegR/RigidBody2D" unique_id=448124263]
-
-[node name="Torso" type="Sprite2D" parent="Parts" unique_id=355161131]
-
-[node name="RigidBody2D" type="RigidBody2D" parent="Parts/Torso" unique_id=1562114927]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Parts/Torso/RigidBody2D" unique_id=579777570]
-
-[node name="ArmL" type="Sprite2D" parent="Parts" unique_id=1219942514]
-
-[node name="RigidBody2D" type="RigidBody2D" parent="Parts/ArmL" unique_id=698098642]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Parts/ArmL/RigidBody2D" unique_id=644136387]
-
-[node name="ColorRect" type="ColorRect" parent="." unique_id=917252376]
-offset_left = -24.0
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=917252376]
+visible = false
+offset_left = -16.0
 offset_top = -24.0
-offset_right = 24.0
+offset_right = 16.0
 offset_bottom = 24.0
+
+[node name="ColorRect3" type="ColorRect" parent="." unique_id=134458866]
+visible = false
+offset_left = -16.0
+offset_top = -56.0
+offset_right = 16.0
+offset_bottom = -24.0
+color = Color(1, 1, 0, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="." unique_id=184178790]
+visible = false
+offset_left = -16.0
+offset_top = 40.0
+offset_bottom = 104.0
+color = Color(1, 0, 0, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="." unique_id=352033037]
+visible = false
+offset_left = -16.0
+offset_top = 24.0
+offset_right = 16.0
+offset_bottom = 40.0
+color = Color(1, 0, 1, 1)
+
+[node name="ColorRect6" type="ColorRect" parent="." unique_id=1775627626]
+visible = false
+offset_top = 40.0
+offset_right = 16.0
+offset_bottom = 104.0
+color = Color(0, 1, 0, 1)
+
+[node name="ColorRect7" type="ColorRect" parent="." unique_id=2053772847]
+visible = false
+offset_left = 8.0
+offset_top = -16.0
+offset_right = 32.0
+offset_bottom = 56.0
+color = Color(1, 1, 0, 1)
+
+[node name="ArmL2" type="Node2D" parent="." unique_id=1881172304]
+position = Vector2(-16, -16)
+
+[node name="ArmR" type="Sprite2D" parent="ArmL2" unique_id=1248250193]
+position = Vector2(16, 16)
+
+[node name="RigidBody2D" type="RigidBody2D" parent="ArmL2/ArmR" unique_id=557938914]
+physics_material_override = SubResource("PhysicsMaterial_v0iea")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ArmL2/ArmR/RigidBody2D" unique_id=36336359]
+position = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_v0iea")
+
+[node name="Body" type="Sprite2D" parent="ArmL2" unique_id=38952348]
+position = Vector2(16, 16)
+
+[node name="RigidBody2D" type="RigidBody2D" parent="ArmL2/Body" unique_id=1103394719]
+physics_material_override = SubResource("PhysicsMaterial_cvnsp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ArmL2/Body/RigidBody2D" unique_id=96061088]
+shape = SubResource("RectangleShape2D_cvnsp")
+
+[node name="Head" type="Sprite2D" parent="ArmL2" unique_id=1143208885]
+position = Vector2(16, 16)
+
+[node name="RigidBody2D" type="RigidBody2D" parent="ArmL2/Head" unique_id=54497772]
+physics_material_override = SubResource("PhysicsMaterial_6t5aa")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ArmL2/Head/RigidBody2D" unique_id=689275484]
+position = Vector2(0, -40)
+shape = SubResource("RectangleShape2D_6t5aa")
+
+[node name="LegR" type="Sprite2D" parent="ArmL2" unique_id=298474205]
+position = Vector2(16, 16)
+
+[node name="RigidBody2D" type="RigidBody2D" parent="ArmL2/LegR" unique_id=663944509]
+physics_material_override = SubResource("PhysicsMaterial_vgqql")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ArmL2/LegR/RigidBody2D" unique_id=448124263]
+position = Vector2(8, 72)
+shape = SubResource("RectangleShape2D_vgqql")
+
+[node name="LegL" type="Sprite2D" parent="ArmL2" unique_id=228086585]
+position = Vector2(16, 16)
+
+[node name="RigidBody2D" type="RigidBody2D" parent="ArmL2/LegL" unique_id=30884155]
+physics_material_override = SubResource("PhysicsMaterial_x3wgy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ArmL2/LegL/RigidBody2D" unique_id=1294220341]
+position = Vector2(-8, 72)
+shape = SubResource("RectangleShape2D_x3wgy")
+
+[node name="Torso" type="Sprite2D" parent="ArmL2" unique_id=355161131]
+position = Vector2(16, 16)
+
+[node name="RigidBody2D" type="RigidBody2D" parent="ArmL2/Torso" unique_id=1562114927]
+physics_material_override = SubResource("PhysicsMaterial_fkybt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ArmL2/Torso/RigidBody2D" unique_id=579777570]
+position = Vector2(0, 32)
+shape = SubResource("RectangleShape2D_fkybt")
+
+[node name="ArmL" type="Sprite2D" parent="ArmL2" unique_id=1219942514]
+position = Vector2(16, 16)
+
+[node name="RigidBody2D" type="RigidBody2D" parent="ArmL2/ArmL" unique_id=698098642]
+physics_material_override = SubResource("PhysicsMaterial_3smsa")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ArmL2/ArmL/RigidBody2D" unique_id=644136387]
+position = Vector2(-24, 20)
+shape = SubResource("RectangleShape2D_3smsa")
+
+[node name="ArmLBody" type="PinJoint2D" parent="ArmL2" unique_id=2002023383]
+position = Vector2(8, 0)
+node_a = NodePath("../ArmL/RigidBody2D")
+node_b = NodePath("../Body/RigidBody2D")
+motor_enabled = true
+
+[node name="ArmRBody" type="PinJoint2D" parent="ArmL2" unique_id=1808022938]
+position = Vector2(24, 0)
+node_a = NodePath("../ArmR/RigidBody2D")
+node_b = NodePath("../Body/RigidBody2D")
+
+[node name="TorsoBody" type="PinJoint2D" parent="ArmL2" unique_id=1553689333]
+position = Vector2(16, 40)
+node_a = NodePath("../Torso/RigidBody2D")
+node_b = NodePath("../Body/RigidBody2D")
+
+[node name="HeadBody" type="PinJoint2D" parent="ArmL2" unique_id=1627799431]
+position = Vector2(16, -8)
+node_a = NodePath("../Head/RigidBody2D")
+node_b = NodePath("../Body/RigidBody2D")
+
+[node name="LegLTorso" type="PinJoint2D" parent="ArmL2" unique_id=153704705]
+position = Vector2(8, 56)
+node_a = NodePath("../LegL/RigidBody2D")
+node_b = NodePath("../Torso/RigidBody2D")
+
+[node name="LegRTorso" type="PinJoint2D" parent="ArmL2" unique_id=1936272996]
+position = Vector2(24, 56)
+node_a = NodePath("../LegR/RigidBody2D")
+node_b = NodePath("../Torso/RigidBody2D")
